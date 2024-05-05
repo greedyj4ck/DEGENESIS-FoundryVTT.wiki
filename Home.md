@@ -1,6 +1,6 @@
 Welcome to the DEGENESIS-FoundryVTT wiki!
 
-    Degenesis® is ™ SIXMOREVODKA Studio GmbH. All rights reserved. This module contains information and graphics from Primal Punk / Katharsys that have been used with permission from the publisher. All used content from the handbook belong to the respective authors.
+> Degenesis® is ™ SIXMOREVODKA Studio GmbH. All rights reserved. This module contains information and graphics from Primal Punk / Katharsys that have been used with permission from the publisher. All used content from the handbook belong to the respective authors.
 
 **Join the Court Of The Piast Discord to be up to date with system development.**
 
